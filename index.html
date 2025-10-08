@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Red-Team Orchestrator for DevSecOps</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>AI Red-Team Orchestrator</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#architecture">Architecture</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#safety">Safety</a></li>
+                <li><a href="#demo">Demo</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="overview" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    AI Red-Team Orchestrator
+                    <span class="gradient-text">for DevSecOps</span>
+                </h1>
+                <p class="hero-subtitle">
+                    An intelligent security orchestration platform that automates authorized vulnerability scanning,
+                    triages findings with AI, and provides actionable remediation guidance for developers.
+                </p>
+                <div class="hero-badges">
+                    <span class="badge"><i class="fas fa-check-circle"></i> Safe & Legal</span>
+                    <span class="badge"><i class="fas fa-robot"></i> AI-Powered</span>
+                    <span class="badge"><i class="fas fa-cogs"></i> CI/CD Integrated</span>
+                </div>
+                <div class="hero-actions">
+                    <button class="btn btn-primary" onclick="scrollToSection('demo')">
+                        <i class="fas fa-play"></i> View Demo
+                    </button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('architecture')">
+                        <i class="fas fa-info-circle"></i> Learn More
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="security-shield">
+                    <div class="shield-inner">
+                        <i class="fas fa-shield-alt"></i>
+                        <div class="scanning-dots">
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Statement -->
+    <section class="problem-section">
+        <div class="container">
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <h3>Security Gap</h3>
+                    <p>Manual security testing is time-consuming and often misses critical vulnerabilities in fast-paced
+                        development cycles.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Scale Challenge</h3>
+                    <p>Traditional security tools generate overwhelming amounts of data without intelligent
+                        prioritization or context.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Developer Experience</h3>
+                    <p>Security findings often lack actionable guidance, leaving developers unsure how to fix identified
+                        issues.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Architecture Section -->
+    <section id="architecture" class="architecture-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>System Architecture</h2>
+                <p>Intelligent orchestration of security tools with AI-powered analysis and developer-friendly outputs
+                </p>
+            </div>
+
+            <div class="architecture-diagram">
+                <div class="arch-row">
+                    <div class="arch-component ci-cd">
+                        <div class="component-icon">
+                            <i class="fas fa-code-branch"></i>
+                        </div>
+                        <h4>CI/CD Pipeline</h4>
+                        <p>PR Triggers</p>
+                    </div>
+                    <div class="arch-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                    <div class="arch-component orchestrator">
+                        <div class="component-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h4>AI Orchestrator</h4>
+                        <p>Intelligent Agent</p>
+                    </div>
+                    <div class="arch-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                    <div class="arch-component testbed">
+                        <div class="component-icon">
+                            <i class="fas fa-flask"></i>
+                        </div>
+                        <h4>Test Environment</h4>
+                        <p>Juice Shop & DVWA</p>
+                    </div>
+                </div>
+
+                <div class="arch-row">
+                    <div class="arch-component scanners">
+                        <div class="component-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h4>Security Scanners</h4>
+                        <p>ZAP, Trivy, Snyk</p>
+                    </div>
+                    <div class="arch-arrow diagonal">
+                        <i class="fas fa-arrow-down"></i>
+                    </div>
+                    <div class="arch-component database">
+                        <div class="component-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h4>Findings Database</h4>
+                        <p>ElasticSearch/PostgreSQL</p>
+                    </div>
+                </div>
+
+                <div class="arch-row">
+                    <div class="arch-component llm">
+                        <div class="component-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h4>AI/ML Engine</h4>
+                        <p>Analysis & Prioritization</p>
+                    </div>
+                    <div class="arch-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                    <div class="arch-component portal">
+                        <div class="component-icon">
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                        <h4>Developer Portal</h4>
+                        <p>PR Comments & Dashboard</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Key Features</h2>
+                <p>Comprehensive security orchestration with intelligent automation</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <h3>Automated Orchestration</h3>
+                    <p>Seamlessly coordinates multiple security scanners and tools through unified APIs, ensuring
+                        comprehensive coverage without manual intervention.</p>
+                    <ul class="feature-list">
+                        <li>OWASP ZAP integration</li>
+                        <li>Container scanning (Trivy)</li>
+                        <li>Dependency analysis (Snyk)</li>
+                        <li>Custom fuzzer support</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-filter"></i>
+                    </div>
+                    <h3>Intelligent Triage</h3>
+                    <p>AI-powered deduplication and prioritization of security findings using CVSS scoring and
+                        contextual analysis.</p>
+                    <ul class="feature-list">
+                        <li>Smart deduplication</li>
+                        <li>CVSS-based prioritization</li>
+                        <li>Context-aware scoring</li>
+                        <li>False positive reduction</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Natural Language Analysis</h3>
+                    <p>LLM-powered explanations that translate technical findings into actionable insights for
+                        developers.</p>
+                    <ul class="feature-list">
+                        <li>Plain English summaries</li>
+                        <li>MITRE ATT&CK mapping</li>
+                        <li>OWASP Top 10 alignment</li>
+                        <li>Remediation guidance</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-code-branch"></i>
+                    </div>
+                    <h3>CI/CD Integration</h3>
+                    <p>Seamless integration with development workflows, providing real-time security feedback on pull
+                        requests.</p>
+                    <ul class="feature-list">
+                        <li>GitHub Actions support</li>
+                        <li>Jenkins integration</li>
+                        <li>PR comment automation</li>
+                        <li>Build pipeline hooks</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Comprehensive Dashboards</h3>
+                    <p>Real-time visibility into security posture with trend analysis and executive reporting
+                        capabilities.</p>
+                    <ul class="feature-list">
+                        <li>Security metrics</li>
+                        <li>Trend analysis</li>
+                        <li>Executive reports</li>
+                        <li>Custom visualizations</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Safety & Compliance</h3>
+                    <p>Built-in safety mechanisms ensuring all testing is authorized, logged, and non-destructive.</p>
+                    <ul class="feature-list">
+                        <li>Authorization controls</li>
+                        <li>Rate limiting</li>
+                        <li>Sandboxed execution</li>
+                        <li>Audit logging</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety Section -->
+    <section id="safety" class="safety-section">
+        <div class="container">
+            <div class="safety-content">
+                <div class="safety-text">
+                    <h2>Safety & Legal Compliance</h2>
+                    <p>Our platform is designed with security and legal compliance as core principles, ensuring all
+                        testing activities are authorized, controlled, and non-destructive.</p>
+
+                    <div class="safety-checklist">
+                        <div class="checklist-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Authorized Testing Only</h4>
+                                <p>Only test systems you own or have explicit written authorization for</p>
+                            </div>
+                        </div>
+                        <div class="checklist-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Isolated Test Environments</h4>
+                                <p>Run active tests against isolated test/staging copies using vulnerable test apps like
+                                    OWASP Juice Shop</p>
+                            </div>
+                        </div>
+                        <div class="checklist-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Rate Limiting & Sandboxing</h4>
+                                <p>Built-in controls prevent destructive actions and ensure controlled testing</p>
+                            </div>
+                        </div>
+                        <div class="checklist-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Comprehensive Logging</h4>
+                                <p>Complete audit trail with rollback capabilities for all testing activities</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="safety-visual">
+                    <div class="safety-shield">
+                        <div class="shield-layers">
+                            <div class="layer layer-1"></div>
+                            <div class="layer layer-2"></div>
+                            <div class="layer layer-3"></div>
+                        </div>
+                        <div class="shield-center">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section id="demo" class="demo-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Live Demo Dashboard</h2>
+                <p>Experience the power of AI-driven security orchestration</p>
+            </div>
+
+            <div class="demo-dashboard">
+                <div class="dashboard-header">
+                    <div class="dashboard-title">
+                        <h3>Security Scan Results</h3>
+                        <span class="scan-status active">
+                            <i class="fas fa-circle"></i> Scan Active
+                        </span>
+                    </div>
+                    <div class="dashboard-controls">
+                        <button class="btn btn-small">Refresh</button>
+                        <button class="btn btn-small btn-secondary">Export</button>
+                    </div>
+                </div>
+
+                <div class="dashboard-metrics">
+                    <div class="metric-card critical">
+                        <div class="metric-icon">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <div class="metric-content">
+                            <h4>3</h4>
+                            <p>Critical Issues</p>
+                        </div>
+                    </div>
+                    <div class="metric-card high">
+                        <div class="metric-icon">
+                            <i class="fas fa-exclamation-circle"></i>
+                        </div>
+                        <div class="metric-content">
+                            <h4>7</h4>
+                            <p>High Priority</p>
+                        </div>
+                    </div>
+                    <div class="metric-card medium">
+                        <div class="metric-icon">
+                            <i class="fas fa-info-circle"></i>
+                        </div>
+                        <div class="metric-content">
+                            <h4>12</h4>
+                            <p>Medium Risk</p>
+                        </div>
+                    </div>
+                    <div class="metric-card low">
+                        <div class="metric-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="metric-content">
+                            <h4>5</h4>
+                            <p>Low Priority</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-content">
+                    <div class="findings-panel">
+                        <h4>Recent Findings</h4>
+                        <div class="finding-item critical">
+                            <div class="finding-header">
+                                <span class="finding-severity">Critical</span>
+                                <span class="finding-type">SQL Injection</span>
+                            </div>
+                            <h5>Unsanitized User Input in Login Form</h5>
+                            <p class="finding-description">
+                                The login endpoint at /api/auth/login directly concatenates user input into SQL queries
+                                without proper sanitization, creating a high-risk SQL injection vulnerability.
+                            </p>
+                            <div class="finding-meta">
+                                <span class="mitre-mapping">MITRE: T1190</span>
+                                <span class="owasp-mapping">OWASP: A03:2021</span>
+                                <span class="cvss-score">CVSS: 9.8</span>
+                            </div>
+                            <div class="ai-recommendation">
+                                <h6><i class="fas fa-robot"></i> AI Recommendation:</h6>
+                                <p>Implement parameterized queries or prepared statements. Use input validation and
+                                    output encoding. Consider using an ORM that handles SQL injection prevention
+                                    automatically.</p>
+                            </div>
+                        </div>
+
+                        <div class="finding-item high">
+                            <div class="finding-header">
+                                <span class="finding-severity">High</span>
+                                <span class="finding-type">XSS</span>
+                            </div>
+                            <h5>Cross-Site Scripting in User Profile</h5>
+                            <p class="finding-description">
+                                User profile data is rendered without proper output encoding, allowing malicious scripts
+                                to be executed in other users' browsers.
+                            </p>
+                            <div class="finding-meta">
+                                <span class="mitre-mapping">MITRE: T1059.007</span>
+                                <span class="owasp-mapping">OWASP: A03:2021</span>
+                                <span class="cvss-score">CVSS: 7.2</span>
+                            </div>
+                            <div class="ai-recommendation">
+                                <h6><i class="fas fa-robot"></i> AI Recommendation:</h6>
+                                <p>Implement proper output encoding for all user-controlled data. Use Content Security
+                                    Policy (CSP) headers. Validate and sanitize all user inputs before rendering.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="scan-progress">
+                        <h4>Scan Progress</h4>
+                        <div class="progress-item">
+                            <div class="progress-header">
+                                <span>OWASP ZAP Scan</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="progress-item">
+                            <div class="progress-header">
+                                <span>Dependency Scan</span>
+                                <span>100%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 100%"></div>
+                            </div>
+                        </div>
+                        <div class="progress-item">
+                            <div class="progress-header">
+                                <span>Container Scan</span>
+                                <span>60%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 60%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>AI Red-Team Orchestrator</h4>
+                    <p>Intelligent security orchestration for modern DevSecOps workflows</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#overview">Overview</a></li>
+                        <li><a href="#architecture">Architecture</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#safety">Safety</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Technologies</h4>
+                    <ul>
+                        <li>OWASP ZAP</li>
+                        <li>Trivy Scanner</li>
+                        <li>AI/ML Models</li>
+                        <li>CI/CD Integration</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AI Red-Team Orchestrator. Built for educational and authorized testing purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
